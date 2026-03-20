@@ -1,0 +1,27 @@
+{
+    "id": "5DE45945",
+    "path": "~/projects/bioinformatics/BRCA/step_1_download_data.R",
+    "project_path": "step_1_download_data.R",
+    "type": "r_source",
+    "hash": "1323454164",
+    "contents": "",
+    "dirty": true,
+    "created": 1774026569722.0,
+    "source_on_save": false,
+    "relative_order": 1,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "18,0",
+        "scrollLine": "8"
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1774027324,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1774027981602,
+    "read_only": false,
+    "read_only_alternatives": []
+}
