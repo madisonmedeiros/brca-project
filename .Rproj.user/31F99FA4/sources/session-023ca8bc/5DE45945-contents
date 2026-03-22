@@ -8,12 +8,29 @@
 
 library(TCGAbiolinks)
 
+# Makes query to find data
 query <- GDCquery(project = "TCGA-BRCA",
                   data.category = "Transcriptome Profiling",
                   experimental.strategy = "RNA-Seq",
                   access = "open")
+
+# Downloads data to disk 
 GDCdownload(query, directory = "GDCdata")
 
+# Prepares data and makes a  RangedSummarizedExperiment
 rna_counts <- GDCprepare(query, directory="GDCdata")
+
+library(SummarizedExperiment)
+
+# Extracts unstranded counts from RangedSUmmarizedExperiment object
+unstranded_rna_counts <- assay(rna_counts, "unstranded")
+
+# Checks how many rows and columns
+dim(unstranded_rna_counts)
+
+# Saves as 
+saveRDS(rna_counts, file = "/home/ubuntu/projects/bioinformatics/BRCA/extracted_data/rna_counts.rds")
+
+
 
 

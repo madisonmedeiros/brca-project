@@ -15,3 +15,5 @@ query <- GDCquery(project = "TCGA-BRCA",
 GDCdownload(query, directory = "GDCdata")
 
 rna_counts <- GDCprepare(query, directory="GDCdata")
+
+
